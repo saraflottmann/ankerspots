@@ -1,0 +1,6 @@
+name = "morning-haze-5cbb"
+main = "worker.js"
+compatibility_date = "2026-06-23"
+
+[assets]
+directory = "."
